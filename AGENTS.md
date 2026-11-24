@@ -19,7 +19,7 @@
 
 ## Git
 
-切りの良いところで日本語メッセージを commit し `origin` へ push する。
+切りの良いところで日本語メッセージを commit し `origin` へ push する。コードを変えたら、push の前に CI と同じ `npm run typecheck`・`npm run lint`・`npm test` を通す（CI は型で落ちるとテスト・ビルドまで進まないので、テストが通っても型で止まる。2026-11-24 NunuDB web で起きた）。
 
 Windows の既定ターミナルは PowerShell。bash 形式の heredoc は使わず、1行メッセージか PowerShell here-string（`@'...'@`）/ `git commit -F` を使う。
 
